@@ -37,11 +37,13 @@ Include=/etc/pacman.d/mirrorlist" > /etc/pacman.d/mirrorcdn
 post_install() {
     link_qdbus
     # Only here, so a person who turns the automatic time off keeps it off
-    systemctl enable --now systemd-timesyncd.service
+    systemctl -q enable --now systemd-timesyncd.service 2>/dev/null
+    return 0
 }
 
 link_qdbus() {
+    # Without Qt the link is there and points to nothing, which -e reads as absent
     if [ ! -e "/usr/local/bin/qdbus" ]; then
-        ln -s /usr/bin/qdbus6 /usr/local/bin/qdbus
+        ln -sf /usr/bin/qdbus6 /usr/local/bin/qdbus
     fi
 }
