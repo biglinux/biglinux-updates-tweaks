@@ -3,6 +3,11 @@ pre_upgrade() {
     systemctl -q disable --now polkit-1-delete.path 2>/dev/null
     systemctl -q disable update-aplications-menu.service timedate-check.service 2>/dev/null
     systemctl -q --global disable update-monitoring.service 2>/dev/null
+    # The upgrade that installed it also started it in the sessions then open
+    for runtime_dir in /run/user/*; do
+        [ -S "$runtime_dir/systemd/private" ] || continue
+        systemctl -q --user -M "${runtime_dir##*/}@" stop update-monitoring.service 2>/dev/null
+    done
     return 0
 }
 
@@ -41,6 +46,7 @@ post_install() {
     return 0
 }
 
+# The link may wait for its target: Qt can come later in the same transaction
 link_qdbus() {
     if [ ! -e /usr/local/bin/qdbus ] && [ ! -L /usr/local/bin/qdbus ]; then
         ln -s /usr/bin/qdbus6 /usr/local/bin/qdbus
