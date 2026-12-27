@@ -2,7 +2,8 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the biglinux-updates-tweaks package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-updates-tweaks\n"
@@ -21,8 +22,12 @@ msgstr "Rendszer módosítások végrehajtása..."
 msgid "BigLinux is pleased to bring you a major update!"
 msgstr "A BigLinux örömmel jelenti be a legújabb frissítést!"
 
-msgid "As part of this update, we are introducing new desktop layouts to further enhance your user experience."
-msgstr "Ezen frissítés részeként új asztali elrendezéseket vezetünk be, hogy tovább javítsuk a felhasználói élményt."
+msgid ""
+"As part of this update, we are introducing new desktop layouts to further enhance your user "
+"experience."
+msgstr ""
+"Ezen frissítés részeként új asztali elrendezéseket vezetünk be, hogy tovább javítsuk a felhasználói "
+"élményt."
 
 msgid "Please be aware that, due to this change,"
 msgstr "Kérjük, vegye figyelembe, hogy ennek a változásnak köszönhetően,"
@@ -30,8 +35,12 @@ msgstr "Kérjük, vegye figyelembe, hogy ennek a változásnak köszönhetően,"
 msgid "all customizations to your desktop layout will be lost."
 msgstr "Minden egyedi beállítás elveszik a munkaasztal elrendezésében."
 
-msgid "This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related customizations."
-msgstr "Ez ikonokat, háttérképeket, panel elrendezéseket, widgeteket és minden egyéb elrendezéshez kapcsolódó testreszabást tartalmaz."
+msgid ""
+"This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related "
+"customizations."
+msgstr ""
+"Ez ikonokat, háttérképeket, panel elrendezéseket, widgeteket és minden egyéb elrendezéshez "
+"kapcsolódó testreszabást tartalmaz."
 
 msgid "BigLinux Update"
 msgstr "BigLinux frissítés"
