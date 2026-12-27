@@ -3,7 +3,6 @@
 # This file is distributed under the same license as the biglinux-updates-tweaks package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-updates-tweaks\n"
@@ -22,12 +21,8 @@ msgstr "Anpassungen am System vornehmen ..."
 msgid "BigLinux is pleased to bring you a major update!"
 msgstr "BigLinux ist erfreut, Ihnen ein größeres Update präsentieren zu können!"
 
-msgid ""
-"As part of this update, we are introducing new desktop layouts to further enhance your user "
-"experience."
-msgstr ""
-"Im Zuge dieser Aktualisierung führen wir neue Desktop-Layouts ein, um Ihre Benutzerfahrung "
-"weiter zu verbessern."
+msgid "As part of this update, we are introducing new desktop layouts to further enhance your user experience."
+msgstr "Im Zuge dieser Aktualisierung führen wir neue Desktop-Layouts ein, um Ihre Benutzerfahrung weiter zu verbessern."
 
 msgid "Please be aware that, due to this change,"
 msgstr "Bitte seien Sie sich bewusst, dass aufgrund dieser Änderung "
@@ -35,12 +30,8 @@ msgstr "Bitte seien Sie sich bewusst, dass aufgrund dieser Änderung "
 msgid "all customizations to your desktop layout will be lost."
 msgstr "alle individuellen Anpassungen an Ihrem Desktop-Layout verloren gehen."
 
-msgid ""
-"This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related "
-"customizations."
-msgstr ""
-"Dazu gehören Icons, Hintergrundbilder, Bedienfeldanordnungen, Widgets und alle anderen Layout-"
-"bezogenen individuellen Anpassungen."
+msgid "This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related customizations."
+msgstr "Dazu gehören Icons, Hintergrundbilder, Bedienfeldanordnungen, Widgets und alle anderen Layout-bezogenen individuellen Anpassungen."
 
 msgid "BigLinux Update"
 msgstr "BigLinux-Aktualisierung"

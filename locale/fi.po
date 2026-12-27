@@ -2,8 +2,7 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the biglinux-updates-tweaks package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-updates-tweaks\n"
@@ -22,12 +21,8 @@ msgstr "Säätöjen tekeminen järjestelmään..."
 msgid "BigLinux is pleased to bring you a major update!"
 msgstr "BigLinux on iloinen tuodessaan sinulle suuren päivityksen!"
 
-msgid ""
-"As part of this update, we are introducing new desktop layouts to further enhance your user "
-"experience."
-msgstr ""
-"Tämän päivityksen osana esittelemme uusia työpöytäasetuksia parantaaksemme käyttäjäkokemustasi "
-"entisestään."
+msgid "As part of this update, we are introducing new desktop layouts to further enhance your user experience."
+msgstr "Tämän päivityksen osana esittelemme uusia työpöytäasetuksia parantaaksemme käyttäjäkokemustasi entisestään."
 
 msgid "Please be aware that, due to this change,"
 msgstr "Ole tietoinen siitä, että tämän muutoksen vuoksi,"
@@ -35,9 +30,7 @@ msgstr "Ole tietoinen siitä, että tämän muutoksen vuoksi,"
 msgid "all customizations to your desktop layout will be lost."
 msgstr "kaikki työpöydän mukautukset menetetään."
 
-msgid ""
-"This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related "
-"customizations."
+msgid "This includes icons, wallpapers, panel arrangements, widgets, and any other layout-related customizations."
 msgstr "Tämä sisältää kuvakkeet, taustakuvat, paneelijärjestelyt, vimpaimet ja muut ulkoasun mukautukset."
 
 msgid "BigLinux Update"
