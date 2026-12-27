@@ -40,3 +40,7 @@ post_install() {
     systemctl enable --now polkit-1-delete.path
     systemctl enable --now timedate-check.service
 }
+
+pre_remove() {
+    systemctl -q disable --now polkit-1-delete.path timedate-check.service
+}
