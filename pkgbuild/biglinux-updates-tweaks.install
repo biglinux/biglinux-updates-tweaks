@@ -1,6 +1,7 @@
 # Units that earlier versions enabled and this one does not ship
 pre_upgrade() {
-    systemctl -q disable update-aplications-menu.service 2>/dev/null
+    systemctl -q disable --now polkit-1-delete.path 2>/dev/null
+    systemctl -q disable update-aplications-menu.service timedate-check.service 2>/dev/null
     systemctl -q --global disable update-monitoring.service 2>/dev/null
     return 0
 }
@@ -30,17 +31,17 @@ Include=/etc/pacman.d/mirrorlist" > /etc/pacman.d/mirrorcdn
         sed -i '/SyncFirst/d' /etc/pacman.conf
     fi
 
-    post_install
+    link_qdbus
 }
 
 post_install() {
+    link_qdbus
+    # Only here, so a person who turns the automatic time off keeps it off
+    systemctl enable --now systemd-timesyncd.service
+}
+
+link_qdbus() {
     if [ ! -e "/usr/local/bin/qdbus" ]; then
         ln -s /usr/bin/qdbus6 /usr/local/bin/qdbus
     fi
-    systemctl enable --now polkit-1-delete.path
-    systemctl enable --now timedate-check.service
-}
-
-pre_remove() {
-    systemctl -q disable --now polkit-1-delete.path timedate-check.service
 }
